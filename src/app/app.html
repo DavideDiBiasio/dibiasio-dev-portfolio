@@ -310,6 +310,8 @@
             <ul class="skills__slots">
               <li class="slot">Java</li>
               <li class="slot">Spring Boot</li>
+              <li class="slot">Node.js / Express</li>
+              <li class="slot">API REST</li>
               <li class="slot">SQL</li>
             </ul>
           </div>
@@ -318,6 +320,7 @@
             <h3 class="hud-label skills__heading">Strumenti</h3>
             <ul class="skills__slots">
               <li class="slot">Git / GitHub</li>
+              <li class="slot">Vitest</li>
             </ul>
           </div>
         </div>
@@ -335,18 +338,61 @@
           <h3 class="project__title">Il mio portfolio</h3>
 
           <p>
-            Il sito che stai visitando. Lo sto costruendo con Angular,
-            curando struttura, stile e visualizzazione su schermi diversi.
-            Uso Git e GitHub per tenere traccia delle modifiche.
+            Il sito che stai visitando, fatto con Angular e TypeScript.
+            Il cielo in alto non è un’immagine: viene calcolato al momento.
+            Posizione di Sole, Luna, pianeti e stelle, fase lunare, alba e
+            tramonto vengono da calcoli astronomici (elementi orbitali JPL,
+            tempo siderale, coordinate orizzontali), e il meteo arriva in
+            tempo reale dalle API di Open-Meteo.
+          </p>
+
+          <p>
+            I calcoli sono verificati con test unitari in Vitest su eventi
+            reali, come l’eclissi solare dell’8 aprile 2024. Lo stato è
+            gestito con i signal di Angular e il panorama è disegnato pixel
+            per pixel su canvas.
           </p>
 
           <ul class="project__tech" aria-label="Tecnologie">
             <li>Angular</li>
             <li>TypeScript</li>
             <li>SCSS</li>
+            <li>Canvas</li>
+            <li>API REST</li>
+            <li>Vitest</li>
           </ul>
 
-          <a class="text-link" href="https://github.com/ZiboNazionale/zibo-dev-portfolio" target="_blank" rel="noopener noreferrer">
+          <a class="text-link" href="https://github.com/DavideDiBiasio/dibiasio-dev-portfolio" target="_blank" rel="noopener noreferrer">
+            Guarda il codice su GitHub
+            <svg class="text-link__icon" viewBox="0 0 8 8" width="12" height="12" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+              <path d="M2 0h6v6H7V2H6v1H5v1H4v1H3v1H2v1H1v1H0V7h1V6h1V5h1V4h1V3h1V2h1V1H2z" fill="currentColor" />
+            </svg>
+            <span class="visually-hidden">(si apre in una nuova scheda)</span>
+          </a>
+        </article>
+
+        <article class="project">
+          <p class="hud-label project__status">Completato</p>
+          <h3 class="project__title">Media App</h3>
+
+          <p>
+            Un’applicazione full-stack per caricare immagini e video e
+            guardarli in una galleria. Il frontend in Angular gestisce
+            caricamenti multipli con drag and drop, anteprima e barra di
+            avanzamento. Il backend in Node.js ed Express espone un’API REST
+            per caricare, elencare ed eliminare i file, con controlli su tipo
+            e dimensione sia nel browser sia sul server.
+          </p>
+
+          <ul class="project__tech" aria-label="Tecnologie">
+            <li>Angular</li>
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>API REST</li>
+          </ul>
+
+          <a class="text-link" href="https://github.com/DavideDiBiasio/media-app" target="_blank" rel="noopener noreferrer">
             Guarda il codice su GitHub
             <svg class="text-link__icon" viewBox="0 0 8 8" width="12" height="12" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
               <path d="M2 0h6v6H7V2H6v1H5v1H4v1H3v1H2v1H1v1H0V7h1V6h1V5h1V4h1V3h1V2h1V1H2z" fill="currentColor" />
@@ -415,7 +461,7 @@
           <span class="visually-hidden">(si apre in una nuova scheda)</span>
         </a>
 
-        <a class="button button--ghost" href="https://github.com/ZiboNazionale" target="_blank" rel="noopener noreferrer">
+        <a class="button button--ghost" href="https://github.com/DavideDiBiasio" target="_blank" rel="noopener noreferrer">
           GitHub
           <svg class="text-link__icon" viewBox="0 0 8 8" width="12" height="12" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
             <path d="M2 0h6v6H7V2H6v1H5v1H4v1H3v1H2v1H1v1H0V7h1V6h1V5h1V4h1V3h1V2h1V1H2z" fill="currentColor" />
