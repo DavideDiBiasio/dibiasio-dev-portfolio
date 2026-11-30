@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "zibo-dev-portfolio": {
+    "dibiasio-dev-portfolio": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -61,10 +61,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "zibo-dev-portfolio:build:production"
+              "buildTarget": "dibiasio-dev-portfolio:build:production"
             },
             "development": {
-              "buildTarget": "zibo-dev-portfolio:build:development"
+              "buildTarget": "dibiasio-dev-portfolio:build:development"
             }
           },
           "defaultConfiguration": "development"

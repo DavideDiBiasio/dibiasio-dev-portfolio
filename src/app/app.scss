@@ -888,6 +888,10 @@ main:focus {
     color: var(--ink-muted);
   }
 
+  p + p {
+    margin-top: 0.75rem;
+  }
+
   &:last-child {
     padding-bottom: 0;
   }
